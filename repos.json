@@ -1,0 +1,12 @@
+{
+  "urls": [
+    {
+      "url": "https://cdn.jsdelivr.net/gh/你的GitHub用户名/tvbox-config@main/tvbox.json",
+      "name": "我的仓（jsDelivr 加速）"
+    },
+    {
+      "url": "https://gitee.com/你的Gitee用户名/tvbox-config/raw/master/tvbox.json",
+      "name": "备用仓（Gitee）"
+    }
+  ]
+}

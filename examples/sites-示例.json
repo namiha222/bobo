@@ -1,0 +1,32 @@
+[
+  {
+    "key": "self_cms",
+    "name": "自建点播库",
+    "type": 0,
+    "api": "https://video.example.com/api.php/provide/vod/",
+    "searchable": 1,
+    "quickSearch": 1,
+    "filterable": 1,
+    "ext": ""
+  },
+  {
+    "key": "self_alist",
+    "name": "我的网盘",
+    "type": 3,
+    "api": "csp_Alist",
+    "searchable": 0,
+    "quickSearch": 0,
+    "filterable": 1,
+    "ext": "http://192.168.1.10:5244"
+  },
+  {
+    "key": "self_emby",
+    "name": "家庭影音",
+    "type": 3,
+    "api": "csp_Emby",
+    "searchable": 0,
+    "quickSearch": 0,
+    "filterable": 0,
+    "ext": "http://192.168.1.10:8096##你的APIKEY##你的用户ID"
+  }
+]
